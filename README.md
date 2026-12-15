@@ -82,3 +82,5 @@ To use groundhog, please:
 (3) make sure that you are in a fresh R session. If you are using Windows, you may encounter some difficulties with package dependecies. 
 
 We specify how to work around these issues in the code. 
+
+Credit to Amit Goldenberg for developing this template.
